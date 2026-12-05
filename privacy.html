@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="What the app sends, where it goes, and how to switch it off.">
 <title>Privacy · CueCue</title>
-<link rel="icon" href="icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -43,12 +43,12 @@
   <h2>During the beta only</h2>
   <p>Test builds (TestFlight) keep a closer eye on how the app runs, so problems are found and fixed quickly while it's being tried. The app says so the first time it opens. On top of the log above, a beta build notes:</p>
   <ul>
-    <li><b>More detail on visits:</b> whether a stick was open, its kind (Rekordbox or a folder of music) and how many songs it and the phone hold.</li>
+    <li><b>More detail on visits:</b> whether a stick was open, its kind (exported from DJ software, or a folder of music) and how many songs it and the phone hold.</li>
     <li><b>Which tab was opened</b> (USB, Downloaded, Search and so on).</li>
   </ul>
   <p>No song names, file names or personal details are in these. The App Store version doesn't record them.</p>
   <h2>USB reports (only when you send one)</h2>
-  <p>A hidden tool for testers sends a report about one stick, for looking into a stick that behaves oddly. It holds how the stick is formatted, its folder and file names, sizes and counts, the state of its Rekordbox files and the app's notes about USBs. No music is sent. It's only sent when you press the button, and it comes with a short code to quote.</p>
+  <p>A hidden tool for testers sends a report about one stick, for looking into a stick that behaves oddly. It holds how the stick is formatted, its folder and file names, sizes and counts, the state of its DJ library files and the app's notes about USBs. No music is sent. It's only sent when you press the button, and it comes with a short code to quote.</p>
 
   <p>Each part of the log comes with the time it happened and the app's version. Each batch also carries:</p>
   <ul>
@@ -58,7 +58,7 @@
   <p>Notes other than your own reports are cut off at 500 characters.</p>
 
   <h2>Where it goes</h2>
-  <p>To a small service I run on Cloudflare (a Cloudflare Worker that saves to a Cloudflare D1 database). It only accepts new reports. The one thing it gives back is a page of totals (how many phones, which screens get the most time, the most common errors), behind a private key only I have. It saves the things listed above and nothing else from the request, so no IP address is stored, though Cloudflare, which carries the request, sees one as any web host would. I read the reports to fix bugs and to decide what to work on next. They aren't shared with anyone else, used for advertising or sold.</p>
+  <p>To a small service I run with a cloud hosting provider (a small web service that saves to a database). It only accepts new reports. The one thing it gives back is a page of totals (how many phones, which screens get the most time, the most common errors), behind a private key only I have. It saves the things listed above and nothing else from the request, so no IP address is stored, though the hosting provider, which carries the request, sees one as any web host would. I read the reports to fix bugs and to decide what to work on next. They aren't shared with anyone else, used for advertising or sold.</p>
   <p>Reports aren't deleted automatically at the moment. Because they aren't tied to you, there's no way to look up “your” reports by name or email.</p>
 
   <h2>Switching it off</h2>
@@ -77,7 +77,7 @@
   </ul>
 
   <h2>What stays on your phone</h2>
-  <p>Your music, playlists, cues, play history, tracklists, downloaded songs, backups and settings are kept on the phone, on your sticks, or in the folders you choose in Files. If you back up a stick to iCloud Drive, Google Drive or another service through Files, that copy is handled by that service, the same as any file you put there.</p>
+  <p>Your music, playlists, cues, play history, tracklists, downloaded songs, backups and settings are kept on the phone, on your sticks, or in the folders you choose in Files. If you back up a stick to a cloud drive through Files, that copy is handled by that service, the same as any file you put there.</p>
   <p>If you save a song card to Photos, iOS asks first, and the app can only add pictures. It can't see your photos.</p>
   <p>The app doesn't ask for your location, contacts, camera or microphone.</p>
 
@@ -85,9 +85,9 @@
   <p>If what the app sends changes, this page changes with it and the date at the top moves.</p>
 
   <h2>Questions</h2>
-  <p>Email <a href="mailto:support@EXAMPLE">support@EXAMPLE</a>.</p>
+  <p>Email <a href="mailto:nicholaspjm@gmail.com">nicholaspjm@gmail.com</a>.</p>
 <footer>
-  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · support@EXAMPLE</p>
+  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · <a href="index.html#feedback">Feedback</a> · nicholaspjm@gmail.com</p>
 </footer>
 </main>
 

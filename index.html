@@ -1,53 +1,108 @@
 <!DOCTYPE html>
 <!-- App name: "CueCue" is a working name (the other option is "re:list").
-     To swap it, replace every "CueCue" in site/*.html. -->
+     To swap it, replace every "CueCue" in site/*.html.
+     Download links: set them in links.json ("testflight", "android"); an empty value shows "coming soon". -->
 <html lang="en-NZ">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Play the music you own off a USB stick or a folder on your phone, with tools for Rekordbox sticks.">
+<meta name="description" content="Play and organise the music on your DJ USBs from your phone: playlists, cues, waveforms, clean-up and gig prep.">
 <title>CueCue</title>
-<link rel="icon" href="icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main class="card">
-  <img class="pic" src="icon.png" alt="CueCue icon: the top of a USB stick" width="160" height="160">
-
   <h1>cuecue</h1>
-  <p class="line">your dj usb, on your phone.</p>
+  <p class="line">play and organise the music on your dj usbs from your phone.</p>
 
   <ul class="links">
-    <li><a href="#beta">join the beta</a></li>
-    <li><a href="#what">what it does</a></li>
-    <li><a href="support.html">support</a></li>
-    <li><a href="privacy.html">privacy</a></li>
+    <li><a href="#features">features</a></li>
+    <li><a href="#get">get it</a></li>
+    <li><a href="#help">help</a></li>
+    <li><a href="#feedback">feedback</a></li>
   </ul>
 
   <section id="what">
-    <h2>what it does</h2>
-    <p>plays the music you own, straight off a usb stick or a folder on your phone.</p>
-    <p>when the stick came out of rekordbox: playlists, hot cues and waveforms, edits saved back to the stick (backed up first), a clean-up and a pre-gig check.</p>
-    <p>two songs at once, to find what mixes well before the gig.</p>
+    <h2>what it is</h2>
+    <p>an iphone app for djs. plug in a usb exported from dj software, or any usb or folder of music, and play, check and tidy it on your phone.</p>
+    <p>no account, no ads, no tracking. works with no signal.</p>
+  </section>
+
+  <section id="features">
+    <h2>features</h2>
     <ul class="does">
-      <li><b>update your usb without a computer.</b> make, rename and reorder playlists, add songs from your phone, copy playlists or a whole stick to another usb.</li>
-      <li><b>prep your sets.</b> plan a gig, run the pre-gig check, keep a spare copy on your phone, and see what you played from the cdj history.</li>
-      <li><b>fix your files.</b> find duplicates, missing songs, messy names and files the cdjs can't play, and fix them on the stick.</li>
-      <li><b>your music at home.</b> connect your computer's music folder and rekordbox collection, and send playlists back to rekordbox.</li>
-      <li><b>safe by design.</b> every change is backed up first and written in a way a pulled stick can't break.</li>
+      <li><b>play your music.</b> songs you own, straight off a usb or a folder on the phone.</li>
+      <li><b>see your dj usb.</b> playlists, folders, hot cues, memory cues, loops and waveforms from the dj library on the usb.</li>
+      <li><b>edit playlists on the usb.</b> make, rename and reorder playlists. the usb is backed up first, and both copies of its library are kept in step.</li>
+      <li><b>two-song view.</b> play two songs side by side with an eq mixer, to try mixes before the gig.</li>
+      <li><b>clean up.</b> find duplicates, missing files, messy names and files dj players can't play.</li>
+      <li><b>gig prep.</b> a pre-gig check of your playlists, and a spare copy on your phone.</li>
+      <li><b>history and tracklists.</b> see what you played from the player history, then export or copy the tracklist.</li>
+      <li><b>offline songs.</b> download songs to the phone to play with no usb and no signal.</li>
     </ul>
   </section>
 
-  <section id="beta">
-    <h2>join the beta</h2>
-    <p>it's on testflight now. the link goes here when the public beta opens (around 10 december).</p>
-    <p>app store: december.</p>
+  <section id="soon">
+    <h2>coming soon</h2>
+    <ul class="does">
+      <li><b>venue history.</b> what you played, where.</li>
+      <li><b>smart playlists.</b> playlists that fill themselves from rules you set.</li>
+      <li><b>android.</b> the app on android phones.</li>
+      <li><b>home library sync.</b> your music collection at home, kept in step with your phone.</li>
+    </ul>
+  </section>
+
+  <section id="get">
+    <h2>get it</h2>
+    <div class="get">
+      <span class="btn off" data-link="testflight">iphone beta (testflight) · coming soon</span>
+      <span class="btn off" data-link="android">android · coming soon</span>
+    </div>
+    <noscript><p class="dim">the public iphone beta opens around 10 december. android is on the way. the links will appear here when they're live.</p></noscript>
+    <p>app store: planned for december.</p>
+  </section>
+
+  <section id="help">
+    <h2>help</h2>
+    <ul class="links tight">
+      <li><a href="support.html">support and questions</a></li>
+      <li><a href="privacy.html">privacy</a></li>
+    </ul>
+  </section>
+
+  <section id="feedback">
+    <h2>feedback</h2>
+    <p>ideas, problems and missing features are all welcome.</p>
+    <p>in the app: <span class="path">settings › beta › suggest or report</span>.</p>
+    <p>by email: <a href="mailto:nicholaspjm@gmail.com">nicholaspjm@gmail.com</a></p>
   </section>
 
   <footer>
-    <p>no account, no ads, no tracking.</p>
-    <p class="small">rekordbox and cdj are trademarks of alphatheta corporation. cuecue isn't made by or connected to them.</p>
+    <p class="small">cuecue · <a href="support.html">support</a> · <a href="privacy.html">privacy</a></p>
   </footer>
 </main>
+<script>
+// Fills in the download buttons from links.json. An empty link stays as "coming soon".
+(function () {
+  var names = { testflight: "iphone beta (testflight)", android: "android" };
+  fetch("links.json", { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : {}; })
+    .then(function (links) {
+      document.querySelectorAll("[data-link]").forEach(function (el) {
+        var key = el.getAttribute("data-link");
+        var url = (links && typeof links[key] === "string") ? links[key].trim() : "";
+        if (!/^https:\/\//.test(url)) return;
+        var a = document.createElement("a");
+        a.className = "btn";
+        a.href = url;
+        a.rel = "noopener";
+        a.textContent = "get " + names[key];
+        el.replaceWith(a);
+      });
+    })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>

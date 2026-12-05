@@ -16,7 +16,6 @@ a { color: inherit; text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .card { width: min(100% - 48px, 380px); margin: 0 auto; padding: 72px 0 64px; }
-.pic { display: block; width: 160px; height: 160px; margin: 0 auto 36px; border: 2px solid var(--line); border-radius: 4px; background: #fff; }
 h1 { font-size: 15px; margin: 0; letter-spacing: 0.02em; }
 .line { margin: 2px 0 0; color: var(--dim); }
 
@@ -53,3 +52,12 @@ footer p { margin: 0 0 6px; }
 .plan { border: 2px solid var(--line); border-radius: 4px; padding: 12px 14px; background: #fff; }
 .does { padding-left: 18px; margin: 14px 0 0; }
 .does li { margin: 0 0 10px; }
+.links.tight { margin: 0; }
+.links.tight li { margin: 0 0 10px; }
+.dim { color: var(--dim); }
+
+/* Download buttons: filled from links.json; "off" is the coming-soon look. */
+.get { display: grid; gap: 10px; margin: 4px 0 14px; }
+.btn { display: block; border: 2px solid var(--line); border-radius: 4px; padding: 10px 14px; background: #fff; font-weight: 600; }
+a.btn:hover { background: var(--fg); color: var(--bg); text-decoration: none; }
+.btn.off { border-style: dashed; border-color: #b9b9b5; color: var(--dim); background: transparent; cursor: default; }
