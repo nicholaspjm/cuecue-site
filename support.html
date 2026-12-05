@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!-- App name: "CueCue" is a working name (the other option is "re:list").
+     To swap it, replace every "CueCue" in site/*.html. -->
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Help with the app: which USB sticks work, editing a stick safely, backups, Clean up, the pre-gig check, and Pro.">
+<title>Support · CueCue</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="card page">
+  <a class="back" href="index.html">← cuecue</a>
+  <h1>Support</h1>
+  <p class="lede">Something not right, or a question before a gig? Here's how to reach me, and answers to the things people ask most.</p>
+
+  <h2>Getting help</h2>
+
+  <div class="qa">
+    <h3>From inside the app</h3>
+    <p>Go to <span class="path">Settings › Beta › Suggest or report</span>. Pick Idea, Problem or Missing feature, write what happened and what you were doing, then tap Send.</p>
+    <p>It goes with the app's log of errors and slow spots, so a problem can be traced back to what the app was doing at the time. There's no reply through the app, so if you'd like an answer, email as well.</p>
+  </div>
+
+  <div class="qa">
+    <h3>By email</h3>
+    <p><a href="mailto:support@EXAMPLE">support@EXAMPLE</a></p>
+    <p>It helps to say which iPhone and iOS version you're on, whether the stick is a Rekordbox export or a plain folder of music, and what you tapped just before it went wrong. A screenshot is gold.</p>
+  </div>
+
+  <div class="qa">
+    <h3>On the TestFlight beta</h3>
+    <p>Take a screenshot and tap Share Beta Feedback to send it with a note. <span class="path">Settings › Beta › Send diagnostics</span> makes a text file of the app's log that you can send wherever you like.</p>
+  </div>
+
+  <h2>Questions</h2>
+
+  <ul class="toc">
+    <li><a href="#sticks">Which USBs work</a></li>
+    <li><a href="#safe">Is editing safe</a></li>
+    <li><a href="#cdjs">What the CDJs need</a></li>
+    <li><a href="#cleanup">Clean up</a></li>
+    <li><a href="#pregig">Pre-gig check</a></li>
+    <li><a href="#backups">Backups</a></li>
+    <li><a href="#pro">Free and Pro</a></li>
+    <li><a href="#offline">No signal</a></li>
+    <li><a href="#home">Home library</a></li>
+    <li><a href="#report">Sending a report</a></li>
+  </ul>
+
+  <div class="qa" id="sticks">
+    <h3>Which USB sticks work?</h3>
+    <p>Two kinds, and the app works out which it's looking at.</p>
+    <ul>
+      <li><b>A stick exported from Rekordbox.</b> You get its playlists and folders, hot cues, memory cues and loops, and Rekordbox's own waveforms. You can edit its playlists on the phone, and the CDJs see the changes.</li>
+      <li><b>Any other stick or folder of music.</b> A plain USB, a folder in Files, or music on the phone itself. Each folder of songs shows up as a playlist, M3U playlists in it are listed too, and tags and artwork are read from the files. These are read-only: the app plays them but doesn't change them.</li>
+    </ul>
+    <p>Plug the stick into the phone (USB-C, or with an adapter) and choose it once; after that it opens by itself when you plug it in. You can have up to four open at once and switch between them at the top of the USB tab. You can also import songs from Files so they play with no stick at all.</p>
+  </div>
+
+  <div class="qa" id="safe">
+    <h3>Is it safe to edit a stick?</h3>
+    <p>This is the part that got the most care, because a stick that won't load at a gig is the worst thing that can happen.</p>
+    <ul>
+      <li><b>Backup first.</b> Before every change, the stick's library files are copied into a backups folder on the stick. The very first backup, the stick as Rekordbox made it, is always kept, along with the ten most recent.</li>
+      <li><b>Checked writes.</b> The change is written beside the old file, checked, swapped in and read back from the stick. If anything at all fails, the backup goes back by itself.</li>
+      <li><b>Both copies kept in step.</b> A Rekordbox stick keeps its playlists twice, once for older CDJs and once for newer ones. Every edit goes into both. If they differ only a little (a name, or the order), they're lined up as the edit is saved. If they differ in a way that matters, the app stops, shows you what's different and lets you pick which one to keep.</li>
+      <li><b>Nothing written over your own changes.</b> If the stick was changed in Rekordbox since the app last read it, the edit is refused and the stick is read again.</li>
+      <li><b>Songs are never deleted.</b> Removing a song from a playlist, or deleting a playlist, leaves the music files where they are.</li>
+    </ul>
+    <p>Anything can be undone with <span class="path">Restore a backup</span> in the USB menu. Two habits worth keeping: tap Eject and wait for “Safe to unplug” before pulling the stick out, and keep your library on your computer too, so you can always export the stick again.</p>
+  </div>
+
+  <div class="qa" id="cdjs">
+    <h3>What do the CDJs need?</h3>
+    <p>A stick exported from Rekordbox. The playlists, cues and waveforms the CDJs show all live in that export, and the app edits it in place, leaving it the way Rekordbox would have. A plain folder of music plays fine in the app, but the CDJs won't show playlists from it.</p>
+    <p>The app works with the songs already on a stick. Copying a playlist to another stick uses the songs that stick already has; putting new music on a stick is still a job for Rekordbox.</p>
+    <p>Some files won't play on every player, and Clean up and the pre-gig check point them out:</p>
+    <ul>
+      <li>OGG, Opus, WMA, APE and DSD files don't play on CDJs.</li>
+      <li>CDJs play up to <span class="num">96 kHz</span> and <span class="num">24-bit</span>.</li>
+      <li>FLAC and ALAC only play on the CDJ-2000NXS2, CDJ-3000, XDJ-1000MK2 and newer.</li>
+    </ul>
+    <p>If the CDJs ever say a stick's library is damaged after editing, use <span class="path">Repair the USB's library</span> in the USB menu (also under <span class="path">Clean up › Fix this USB</span>). It backs up first, too.</p>
+  </div>
+
+  <div class="qa" id="cleanup">
+    <h3>What does Clean up do?</h3>
+    <p>It looks through the stick that's open and lists what could catch you out, problems first:</p>
+    <ul>
+      <li>songs whose file is missing</li>
+      <li>the same song on the stick more than once</li>
+      <li>files some CDJs won't play</li>
+      <li>low-quality files (under <span class="num">256 kbps</span>) that may sound dull on a big system</li>
+      <li>songs in no playlist, and empty playlists</li>
+    </ul>
+    <p>For doubles, keep one copy and every playlist points at it. For messy titles and artists (the file name as the title, ALL CAPS, “Free Download” stuck on the end) it suggests tidier names you can apply one at a time or all at once; that only changes how songs show in the app, not the files or the Rekordbox library. <span class="path">Fix this USB</span> is where the repair and the matching of the two playlist copies live.</p>
+  </div>
+
+  <div class="qa" id="pregig">
+    <h3>What does the pre-gig check do?</h3>
+    <p>Pick the playlists you'll play from and how long your slot is, then press Check. It goes through every song in them for missing files, songs some CDJs won't play, songs with no BPM, big tempo jumps, and whether there's enough music to fill the slot. Results come in one at a time, and tapping one shows the songs it's about.</p>
+    <p>At the end, one tap backs up the stick's playlists to the phone. It's in the USB menu and needs a Rekordbox stick plugged in.</p>
+  </div>
+
+  <div class="qa" id="backups">
+    <h3>How do backups work?</h3>
+    <p>There are three kinds.</p>
+    <ul>
+      <li><b>Automatic, before every edit.</b> Kept on the stick, as above. <span class="path">Restore a backup</span> in the USB menu puts one back.</li>
+      <li><b>Back up this USB.</b> Choose what to copy: just its Rekordbox library, chosen playlists with their music, or everything. Then choose where: the phone, or any folder in Files, which includes iCloud Drive, Google Drive and other USBs. The copy keeps the stick's layout, so copying it onto an empty stick gives you one the CDJs can play. It can also be sent on as a single zip. A backup is never written onto the stick it came from.</li>
+      <li><b>Back up to another USB.</b> Makes a second stick an exact copy of this one, library and music. Because whatever is on the second stick gets replaced, the app asks you to type its name before it starts.</li>
+    </ul>
+  </div>
+
+  <div class="qa" id="pro">
+    <h3>What's free and what's Pro?</h3>
+    <p>Playing, editing, backups and Clean up are free. Pro is for the extras that save working DJs time. During the beta, everything is unlocked.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <ul>
+          <li>Play any stick, folder or song on the phone</li>
+          <li>Playlists, cues and waveforms from Rekordbox sticks</li>
+          <li>Edit playlists on the stick</li>
+          <li>Backups and Restore</li>
+          <li>Clean up and tidier names</li>
+          <li>EQ, filter and loops in the player</li>
+          <li>Keep songs on the phone</li>
+          <li>History</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Pro</h3>
+        <ul>
+          <li>Pre-gig check</li>
+          <li>Tracklists after a gig</li>
+          <li>Smart playlists written to the stick</li>
+          <li>Copy playlists between sticks, and back up to another USB</li>
+          <li>Two songs at once</li>
+          <li>Home library</li>
+        </ul>
+      </div>
+    </div>
+    <p>Pro is planned at <span class="num">$7.99</span> a month or <span class="num">$59.99</span> a year (US dollars). <b>Prices aren't final</b>, and which features sit where may still move before launch. It's an App Store subscription, so it's paid, cancelled and restored through your Apple ID.</p>
+  </div>
+
+  <div class="qa" id="offline">
+    <h3>Does it need signal?</h3>
+    <p>No. Sticks, folders and songs on the phone all play with no connection, and so does anything you've downloaded. If the app can't get online, it carries on as normal.</p>
+  </div>
+
+  <div class="qa" id="home">
+    <h3>What's the home library?</h3>
+    <p>An option for people with a big collection on a computer at home. A small server runs on that computer, and the app can then search the whole collection, see which playlists a song is in and play or download from it, from anywhere. It talks only to the address you type into the app. It takes some setting up, so email if you'd like to try it.</p>
+  </div>
+
+  <div class="qa" id="report">
+    <h3>How do I send a report?</h3>
+    <p><span class="path">Settings › Beta › Suggest or report</span>. Choose Idea, Problem or Missing feature, write it down and tap Send. For a problem, say what happened and what you were doing, and the app's log goes along with it.</p>
+    <p>The log is also sent by itself when the app opens, unless you turn off <span class="path">Settings › Beta › Send automatically</span>. <a href="privacy.html">The privacy page</a> says exactly what's in it.</p>
+  </div>
+<footer>
+  <p><a href="index.html">CueCue</a> · <a href="privacy.html">Privacy</a> · support@EXAMPLE</p>
+  <p>Rekordbox and CDJ are trademarks of AlphaTheta Corporation. This app isn't made by or connected to them.</p>
+</footer>
+</main>
+
+</body>
+</html>

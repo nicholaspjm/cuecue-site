@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- App name: "CueCue" is a working name (the other option is "re:list").
+     To swap it, replace every "CueCue" in site/*.html. -->
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="What the app sends, where it goes, and how to switch it off.">
+<title>Privacy · CueCue</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="card page">
+  <a class="back" href="index.html">← cuecue</a>
+  <h1>Privacy</h1>
+  <p class="updated">Last updated 5 December 2026 (screen times, visits and chosen settings added)</p>
+
+  <p class="lede">The app has no accounts, no ads and no tracking, and nothing is sold. Your music never leaves your phone or your sticks. The one thing it sends is a log that helps fix problems, and you can switch that off.</p>
+
+  <h2>The short version</h2>
+  <ul class="lineup">
+    <li><span>Accounts, sign-in, email address</span><span class="tag">none</span></li>
+    <li><span>Ads, ad networks, tracking across apps or websites</span><span class="tag">none</span></li>
+    <li><span>Analytics or crash tools from other companies</span><span class="tag">none</span></li>
+    <li><span>Your music files, playlists or library</span><span class="tag">stay with you</span></li>
+    <li><span>A log of errors, slow spots, features and screens used</span><span class="tag now">sent, can be off</span></li>
+    <li><span>What you write in Suggest or report</span><span class="tag">sent when you tap Send</span></li>
+  </ul>
+
+  <h2>What the app sends</h2>
+  <p>The app keeps a small log on the phone of what went wrong and what was slow, so problems can be found and fixed. When the app opens, any part of the log that hasn't been sent yet goes to a service I run. The log holds:</p>
+  <ul>
+    <li><b>Crash and performance reports from iOS.</b> Apple's own system hands these to the app at most a day later. What's sent is how many crashes, freezes and heavy-CPU or heavy disk-writing moments there were, and for a crash, the build it happened in, the kind of crash and a list of code addresses where it happened. No song, file or screen content is in it.</li>
+    <li><b>Errors and slow spots.</b> Short notes such as “a file wouldn't play”, “saving playlists to the USB took longer than 3 seconds” or “a search found nothing (5 letters)”. Search words themselves aren't sent, only how many letters there were. Some notes mention a count of songs or playlists, the type of a file (MP3, FLAC and so on), or a technical error from iOS. An error can include the name of a USB stick, or of a file or folder the error was about.</li>
+    <li><b>Which features get used.</b> Once a day at most for each feature, just its name, such as “search” or “backup”, with no detail of what you did with it.</li>
+    <li><b>Which screens are looked at, and for how long.</b> Just the screen's name (“Search”, “Settings”, “the player in the Cover layout”) and the seconds it was open, never what was on it.</li>
+    <li><b>Visits.</b> That the app was opened, and when it's put away, how long it was open.</li>
+    <li><b>How the app is set up.</b> Once a day at most: the player layout, waveform colours, light or dark, and whether a home library is connected (on or off, not its address).</li>
+    <li><b>What you write in Suggest or report,</b> word for word, up to 2,000 characters, and whether you picked Idea, Problem or Missing feature.</li>
+  </ul>
+  <h2>During the beta only</h2>
+  <p>Test builds (TestFlight) keep a closer eye on how the app runs, so problems are found and fixed quickly while it's being tried. The app says so the first time it opens. On top of the log above, a beta build notes:</p>
+  <ul>
+    <li><b>More detail on visits:</b> whether a stick was open, its kind (Rekordbox or a folder of music) and how many songs it and the phone hold.</li>
+    <li><b>Which tab was opened</b> (USB, Downloaded, Search and so on).</li>
+  </ul>
+  <p>No song names, file names or personal details are in these. The App Store version doesn't record them.</p>
+  <h2>USB reports (only when you send one)</h2>
+  <p>A hidden tool for testers sends a report about one stick, for looking into a stick that behaves oddly. It holds how the stick is formatted, its folder and file names, sizes and counts, the state of its Rekordbox files and the app's notes about USBs. No music is sent. It's only sent when you press the button, and it comes with a short code to quote.</p>
+
+  <p>Each part of the log comes with the time it happened and the app's version. Each batch also carries:</p>
+  <ul>
+    <li><b>A random install ID.</b> It's made up on the phone the first time it's needed, and it lets reports from one phone be grouped together. It isn't linked to your name, Apple ID, email, phone number or any advertising ID. Deleting the app throws it away, and a new one is made if you install it again.</li>
+    <li><b>The kind of device</b> (it says “iPhone” or “iPad”, not which model) and <b>the iOS version</b>.</li>
+  </ul>
+  <p>Notes other than your own reports are cut off at 500 characters.</p>
+
+  <h2>Where it goes</h2>
+  <p>To a small service I run on Cloudflare (a Cloudflare Worker that saves to a Cloudflare D1 database). It only accepts new reports. The one thing it gives back is a page of totals (how many phones, which screens get the most time, the most common errors), behind a private key only I have. It saves the things listed above and nothing else from the request, so no IP address is stored, though Cloudflare, which carries the request, sees one as any web host would. I read the reports to fix bugs and to decide what to work on next. They aren't shared with anyone else, used for advertising or sold.</p>
+  <p>Reports aren't deleted automatically at the moment. Because they aren't tied to you, there's no way to look up “your” reports by name or email.</p>
+
+  <h2>Switching it off</h2>
+  <p>Turn off <span class="path">Settings › Beta › Send automatically</span>. The log still builds up on the phone, but nothing goes out by itself.</p>
+  <p>Two things still send when you choose to:</p>
+  <ul>
+    <li><b>Suggest or report.</b> Tapping Send sends your message, along with any of the log that hasn't gone yet, so a problem can be traced. This happens even with Send automatically off, because you asked for it.</li>
+    <li><b>Send diagnostics.</b> This makes a text file of the log, including the full iOS crash reports kept on the phone, and opens the share sheet. It goes only where you send it.</li>
+  </ul>
+
+  <h2>Other connections</h2>
+  <ul>
+    <li><b>Version check.</b> When the app opens, it asks the same service which app version is the newest and which is the oldest still supported, so an older build with a known problem can ask you to update before it touches a stick. The request says it's the iPhone app and carries nothing about you. If there's no signal, nothing is blocked.</li>
+    <li><b>Home library (optional).</b> If you connect a home library, the app talks to the server address you type in, which is your own computer, and to nothing else for it. Your songs, playlists and searches go between your phone and your computer only. iOS asks for permission to use the local network for this.</li>
+    <li><b>Pro subscription.</b> Buying, restoring and cancelling Pro go through Apple's App Store. I never see your payment details; the app only learns whether Pro is active.</li>
+  </ul>
+
+  <h2>What stays on your phone</h2>
+  <p>Your music, playlists, cues, play history, tracklists, downloaded songs, backups and settings are kept on the phone, on your sticks, or in the folders you choose in Files. If you back up a stick to iCloud Drive, Google Drive or another service through Files, that copy is handled by that service, the same as any file you put there.</p>
+  <p>If you save a song card to Photos, iOS asks first, and the app can only add pictures. It can't see your photos.</p>
+  <p>The app doesn't ask for your location, contacts, camera or microphone.</p>
+
+  <h2>Changes</h2>
+  <p>If what the app sends changes, this page changes with it and the date at the top moves.</p>
+
+  <h2>Questions</h2>
+  <p>Email <a href="mailto:support@EXAMPLE">support@EXAMPLE</a>.</p>
+<footer>
+  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · support@EXAMPLE</p>
+</footer>
+</main>
+
+</body>
+</html>
