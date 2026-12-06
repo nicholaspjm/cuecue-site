@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Download links: set them in links.json ("testflight", "android"); an empty value shows "coming soon". -->
+<!-- Download links: set them in links.json ("appstore", "testflight", "android"); an empty value shows "coming soon". -->
 <html lang="en-NZ">
 <head>
 <meta charset="utf-8">
@@ -38,6 +38,7 @@
       <li><b>gig prep.</b> a pre-gig check of your playlists, and a spare copy on your phone.</li>
       <li><b>history and tracklists.</b> see what you played from the player history, then export or copy the tracklist.</li>
       <li><b>offline songs.</b> download songs to the phone to play with no usb and no signal.</li>
+      <li><b>pro.</b> gig prep, tracklists, smart playlists written to the usb, song analysis on your phone, more waveform colours, and your home library on your mac from anywhere.</li>
     </ul>
   </section>
 
@@ -45,20 +46,19 @@
     <h2>coming soon</h2>
     <ul class="does">
       <li><b>venue history.</b> what you played, where.</li>
-      <li><b>smart playlists.</b> playlists that fill themselves from rules you set.</li>
       <li><b>android.</b> the app on android phones. <a href="android.html">help test it</a>.</li>
-      <li><b>home library sync.</b> your music collection at home, kept in step with your phone.</li>
     </ul>
   </section>
 
   <section id="get">
     <h2>get it</h2>
     <div class="get">
+      <span class="btn off" data-link="appstore">iphone (app store) · coming soon</span>
       <span class="btn off" data-link="testflight">iphone beta (testflight) · coming soon</span>
       <span class="btn off" data-link="android">android beta · coming soon</span>
     </div>
-    <noscript><p class="dim">iphone beta: <a href="https://testflight.apple.com/join/hmJckCJ8">testflight</a>. android testers: <a href="android.html">sign up</a>.</p></noscript>
-    <p>app store: planned for december.</p>
+    <noscript><p class="dim">iphone: <a href="https://apps.apple.com/app/id6842726502">app store</a>. iphone beta: <a href="https://testflight.apple.com/join/hmJckCJ8">testflight</a>. android testers: <a href="android.html">sign up</a>.</p></noscript>
+    <p>free on the app store, with pro as an optional subscription.</p>
   </section>
 
   <section id="help">
@@ -72,7 +72,7 @@
   <section id="feedback">
     <h2>feedback</h2>
     <p>ideas, problems and missing features are all welcome.</p>
-    <p>in the app: <span class="path">settings › beta › suggest or report</span>.</p>
+    <p>in the app: <span class="path">settings › feedback › suggest or report</span> (testers: <span class="path">settings › beta</span>).</p>
     <p>by email: <a href="mailto:nicholaspjm@gmail.com">nicholaspjm@gmail.com</a></p>
   </section>
 
@@ -83,7 +83,7 @@
 <script>
 // Fills in the download buttons from links.json. An empty link stays as "coming soon".
 (function () {
-  var names = { testflight: "iphone beta (testflight)", android: "android beta (sign up)" };
+  var names = { appstore: "cuecue on the app store", testflight: "iphone beta (testflight)", android: "android beta (sign up)" };
   fetch("links.json", { cache: "no-store" })
     .then(function (r) { return r.ok ? r.json() : {}; })
     .then(function (links) {
