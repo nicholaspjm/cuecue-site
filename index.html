@@ -48,7 +48,7 @@
     <ul class="does">
       <li><b>venue history.</b> what you played, where.</li>
       <li><b>smart playlists.</b> playlists that fill themselves from rules you set.</li>
-      <li><b>android.</b> the app on android phones.</li>
+      <li><b>android.</b> the app on android phones. <a href="android.html">help test it</a>.</li>
       <li><b>home library sync.</b> your music collection at home, kept in step with your phone.</li>
     </ul>
   </section>
@@ -57,9 +57,9 @@
     <h2>get it</h2>
     <div class="get">
       <span class="btn off" data-link="testflight">iphone beta (testflight) · coming soon</span>
-      <span class="btn off" data-link="android">android · coming soon</span>
+      <span class="btn off" data-link="android">android beta · coming soon</span>
     </div>
-    <noscript><p class="dim">the public iphone beta opens around 10 december. android is on the way. the links will appear here when they're live.</p></noscript>
+    <noscript><p class="dim">iphone beta: <a href="https://testflight.apple.com/join/hmJckCJ8">testflight</a>. android testers: <a href="android.html">sign up</a>.</p></noscript>
     <p>app store: planned for december.</p>
   </section>
 
@@ -85,7 +85,7 @@
 <script>
 // Fills in the download buttons from links.json. An empty link stays as "coming soon".
 (function () {
-  var names = { testflight: "iphone beta (testflight)", android: "android" };
+  var names = { testflight: "iphone beta (testflight)", android: "android beta (sign up)" };
   fetch("links.json", { cache: "no-store" })
     .then(function (r) { return r.ok ? r.json() : {}; })
     .then(function (links) {
