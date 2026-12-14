@@ -4,9 +4,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Play and organise the music on your DJ USBs from your phone: playlists, cues, waveforms, clean-up and gig prep.">
+<meta name="description" content="Play, edit and check your DJ USB from your iPhone: rekordbox playlists, cues and waveforms, safe playlist editing with backups, clean-up and gig prep.">
 <title>CueCue</title>
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="canonical" href="https://cuecuedj.app/">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,50 +16,67 @@
   <p class="line">play and organise the music on your dj usbs from your phone.</p>
 
   <ul class="links">
-    <li><a href="#features">features</a></li>
     <li><a href="#get">get it</a></li>
+    <li><a href="#features">features</a></li>
     <li><a href="#help">help</a></li>
     <li><a href="#feedback">feedback</a></li>
   </ul>
 
-  <section id="what">
-    <h2>what it is</h2>
-    <p>an iphone app for djs. plug in a usb exported from dj software, or any usb or folder of music, and play, check and tidy it on your phone.</p>
-    <p>no account, no ads, no tracking. works with no signal.</p>
+  <section id="get">
+    <h2>get it</h2>
+    <div class="get">
+      <a class="btn" data-link="appstore" href="https://apps.apple.com/app/id6842726502">get cuecue on the app store</a>
+      <a class="btn" data-link="testflight" href="https://testflight.apple.com/join/hmJckCJ8">get iphone beta (testflight)</a>
+      <a class="btn" data-link="android" href="android.html">get android (google play test)</a>
+    </div>
+    <noscript><p class="dim">iphone: <a href="https://apps.apple.com/app/id6842726502">app store</a>. iphone beta: <a href="https://testflight.apple.com/join/hmJckCJ8">testflight</a>. android: <a href="android.html">google play test</a>.</p></noscript>
+    <p>free on the app store (version 1.0.48), with pro as an optional subscription: $4.99 a month or $39.99 a year (us dollars; other countries pay the local equivalent). playing, checking, backing up and editing your usb are always free.</p>
+    <p><b>in the eu, or can't find it on the app store?</b> cuecue isn't on the app store in the 27 eu countries yet, while apple finishes checking our details. you can use the public beta instead:</p>
+    <ol>
+      <li>install <a href="https://apps.apple.com/app/testflight/id899247664">testflight</a> from the app store (free, made by apple).</li>
+      <li>on your iphone, open <a href="https://testflight.apple.com/join/hmJckCJ8">testflight.apple.com/join/hmJckCJ8</a> and tap <b>accept</b>, then <b>install</b>.</li>
+      <li>cuecue installs like any app. testflight keeps it updated, and each beta build lasts 90 days before the next one replaces it.</li>
+    </ol>
   </section>
 
   <section id="features">
     <h2>features</h2>
     <ul class="does">
-      <li><b>play your music.</b> songs you own, straight off a usb or a folder on the phone.</li>
-      <li><b>see your dj usb.</b> playlists, folders, hot cues, memory cues, loops and waveforms from the dj library on the usb.</li>
-      <li><b>edit playlists on the usb.</b> make, rename and reorder playlists. the usb is backed up first, and both copies of its library are kept in step.</li>
-      <li><b>mix mode.</b> play two songs side by side with an eq mixer, to try mixes before the gig.</li>
+      <li><b>play your music.</b> songs you own, straight off a usb, a folder on the phone, or shared into cuecue from other apps.</li>
+      <li><b>see your dj usb.</b> playlists, folders, hot cues, memory cues, loops and waveforms from the rekordbox library on the usb, with bpm and key for every song.</li>
+      <li><b>edit playlists on the usb.</b> make, rename, reorder and delete playlists, and add songs. the usb is backed up first, both of its libraries are kept in step, and any change can be undone (or shake your phone).</li>
+      <li><b>make it ready.</b> turn a plain usb of music into one dj players can read, folders as playlists. beta testers can also make a new dj usb from songs and playlists on the phone.</li>
+      <li><b>mix mode.</b> play two songs side by side with an eq mixer, tempo sync and key matching, to try mixes before the gig.</li>
       <li><b>clean up.</b> find duplicates, missing files, messy names and files dj players can't play.</li>
-      <li><b>gig prep.</b> a pre-gig check of your playlists, and a spare copy on your phone.</li>
-      <li><b>history and tracklists.</b> see what you played from the player history, then export or copy the tracklist.</li>
-      <li><b>offline songs.</b> download songs to the phone to play with no usb and no signal.</li>
-      <li><b>pro.</b> gig prep, tracklists, smart playlists written to the usb, song analysis on your phone, more waveform colours, and your home library on your mac from anywhere.</li>
+      <li><b>gig prep.</b> check your usb before the gig, and back up its playlists to your phone.</li>
+      <li><b>history and tracklists.</b> see what you played from the player history, then copy or share the tracklist of your latest set.</li>
+      <li><b>search everything.</b> songs, artists, albums and playlists across your usbs and your phone.</li>
+      <li><b>offline songs.</b> download songs and whole usbs to the phone to play with no usb and no signal.</li>
+      <li><b>pro.</b> tracklists for every set, in csv and radio-report formats and as an image; set timing to see if your set fills your slot; smart playlists written to the usb; song analysis on your phone; and more waveform colours. beta testers can also try the home library: your rekordbox collection from your computer on your phone.</li>
     </ul>
+  </section>
+
+  <section id="what">
+    <h2>what it is</h2>
+    <p>an iphone app for djs. plug in a usb exported from rekordbox, or any usb or folder of music, and play, check and tidy it on your phone. android is in testing on google play.</p>
+    <p>no account, no ads, no tracking. works with no signal.</p>
   </section>
 
   <section id="soon">
     <h2>coming soon</h2>
+    <p>in testing now, coming in the next update:</p>
+    <ul class="does">
+      <li><b>sound quality check.</b> spot songs that sound lower quality than their bitrate says, or that clip, for one song, a playlist or a whole usb.</li>
+      <li><b>onelibrary for the newest players.</b> add the newer library to a usb that only has the older one, and make it ready writes both.</li>
+      <li><b>match loudness.</b> songs play at a similar level (optional, off to start).</li>
+      <li><b>better duplicate finding.</b> more copies found, with the best copy marked.</li>
+      <li><b>my tags and tracklists by set.</b> my tags carried into onelibrary, and tracklists grouped by set, even past midnight.</li>
+    </ul>
+    <p>later:</p>
     <ul class="does">
       <li><b>venue history.</b> what you played, where.</li>
-      <li><b>android.</b> the app on android phones. <a href="android.html">help test it</a>.</li>
+      <li><b>android.</b> on google play soon. <a href="android.html">get the test version now</a>.</li>
     </ul>
-  </section>
-
-  <section id="get">
-    <h2>get it</h2>
-    <div class="get">
-      <span class="btn off" data-link="appstore">iphone (app store) · coming soon</span>
-      <span class="btn off" data-link="testflight">iphone beta (testflight) · coming soon</span>
-      <span class="btn off" data-link="android">android beta · coming soon</span>
-    </div>
-    <noscript><p class="dim">iphone: <a href="https://apps.apple.com/app/id6842726502">app store</a>. iphone beta: <a href="https://testflight.apple.com/join/hmJckCJ8">testflight</a>. android testers: <a href="android.html">sign up</a>.</p></noscript>
-    <p>free on the app store, with pro as an optional subscription.</p>
   </section>
 
   <section id="help">
@@ -72,18 +90,19 @@
   <section id="feedback">
     <h2>feedback</h2>
     <p>ideas, problems and missing features are all welcome.</p>
-    <p>in the app: <span class="path">settings › feedback › suggest or report</span> (testers: <span class="path">settings › beta</span>).</p>
-    <p>by email: <a href="mailto:nicholaspjm@gmail.com">nicholaspjm@gmail.com</a></p>
+    <p>in the app: <span class="path">settings › feedback › suggest or report</span> (beta testers: <span class="path">settings › beta › suggest or report</span>).</p>
+    <p>by email: <a href="mailto:hello@cuecuedj.app">hello@cuecuedj.app</a></p>
   </section>
 
   <footer>
-    <p class="small">cuecue · <a href="support.html">support</a> · <a href="privacy.html">privacy</a></p>
+    <p class="small">cuecue · <a href="support.html">support</a> · <a href="privacy.html">privacy</a> · © 2026</p>
+    <p class="small dim">cuecue is an independent app. it is not affiliated with or endorsed by the makers of rekordbox or cdj players. rekordbox and cdj are trademarks of their owners.</p>
   </footer>
 </main>
 <script>
 // Fills in the download buttons from links.json. An empty link stays as "coming soon".
 (function () {
-  var names = { appstore: "cuecue on the app store", testflight: "iphone beta (testflight)", android: "android beta (sign up)" };
+  var names = { appstore: "cuecue on the app store", testflight: "iphone beta (testflight)", android: "android (google play test)" };
   fetch("links.json", { cache: "no-store" })
     .then(function (r) { return r.ok ? r.json() : {}; })
     .then(function (links) {

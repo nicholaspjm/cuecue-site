@@ -6,6 +6,7 @@
 <meta name="description" content="What the app sends, where it goes, and how to switch it off.">
 <title>Privacy on Android · CueCue</title>
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="canonical" href="https://cuecuedj.app/privacy-android.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,59 +14,85 @@
 <main class="card page">
   <a class="back" href="index.html">← cuecue</a>
   <h1>Privacy on Android</h1>
-  <p class="updated">Last updated 6 December 2026</p>
-  <p>The Android app has no accounts, no ads and no tracking, and nothing about you is sold. It has no</p>
-  <p>internet access at all, so your music, playlists and everything else stay on your phone and your</p>
-  <p>USB sticks.</p>
+  <p class="updated">Last updated 14 December 2026 (updates through Google Play added)</p>
+  <p>The Android app has no accounts, no ads and no tracking, and nothing about you is sold. Your music never leaves your phone, your USB sticks or your own computer. The app uses the internet for three things only, each described below: your home library, if you connect one; the list of known issues; and diagnostics and reports, which are sent only if you turn that on or tap Send.</p>
+
   <h2>The short version</h2>
   <ul class="lineup">
     <li><span>Accounts, sign-in, email address</span><span class="tag">none</span></li>
     <li><span>Ads, ad networks, tracking across apps or websites</span><span class="tag">none</span></li>
     <li><span>Analytics or crash tools from other companies</span><span class="tag">none</span></li>
     <li><span>Your music files, playlists or library</span><span class="tag">stay with you</span></li>
-    <li><span>A log of errors and slow spots</span><span class="tag">kept on the phone; sent only if you send it</span></li>
+    <li><span>Home library (optional)</span><span class="tag">your computer only</span></li>
+    <li><span>A log of errors, slow spots and features used</span><span class="tag">off unless you turn it on</span></li>
+    <li><span>What you write in Suggest or report, or Tell us how a player worked</span><span class="tag">sent when you tap Send</span></li>
   </ul>
+
   <h2>What the app reads</h2>
-  <p>When you choose a USB stick or a folder, Android's own folder picker gives the app access to that</p>
-  <p>stick or folder and nothing else. The app reads the music files and the DJ library on it to show</p>
-  <p>your songs, playlists, cues and waveforms. When you change a playlist, it writes to the stick's</p>
-  <p>library, after making a backup on the stick. Nothing it reads is sent anywhere.</p>
-  <h2>What stays on your phone</h2>
-  <p>Your settings, play history, gigs and tracklists, the playlists and songs you keep on the phone</p>
-  <p>(Downloads), and backups you make to the phone are kept in the app's own storage. Backups you save</p>
-  <p>to another folder or stick go where you choose. Uninstalling the app deletes its own storage.</p>
+  <p>When you choose a USB stick or a folder, Android's own folder picker gives the app access to that stick or folder and nothing else. The app reads the music files and the DJ library on it to show your songs, playlists, cues and waveforms. When you change a playlist, it writes to the stick's library, after making a backup on the stick. Nothing it reads is sent anywhere.</p>
+
+  <h2>What goes over the internet</h2>
+  <ul>
+    <li><b>Home library (optional).</b> If you connect a home library in Settings › Home library, the app talks to the address you type in, which is your own computer running the CueCue home library, and to nothing else for it. It sends the token you typed (so your computer knows it's you), your searches, and which songs, covers and playlists to fetch; your computer sends back your library's details, songs and covers. When the app comes to the front, it asks your computer for the latest version of the playlists and songs you've downloaded from it (songs by their number in your library) and fetches any that changed or were still waiting, so the copies on the phone stay up to date. All of this goes between your phone and your computer only, over your home network or your own private network (VPN), and never through a service I run. Plain http:// is only used for addresses on a home or private network; anything else has to use https://.</li>
+    <li><b>Known issues.</b> Opening Known issues in Settings asks the service described under “Where it goes” for the current list of known problems. The request says it's the Android app and carries nothing about you. Without a signal, the last list downloaded is shown.</li>
+    <li><b>Diagnostics and reports</b>, only as described in the next section.</li>
+    <li><b>Pro and tips</b> are bought through Google Play, which does its own connecting (see “Pro, tips and ratings”).</li>
+    <li><b>Updates.</b> When installed from Google Play, the app asks Google Play whether a newer version is out, and if so shows a bar or starts the update. Google Play handles this; the app sends nothing about you. Copies installed from a downloaded file don't check.</li>
+  </ul>
+
   <h2>The diagnostics log</h2>
-  <p>The app keeps a small log on the phone of what went wrong and what was slow, so problems can be</p>
-  <p>found and fixed: short notes such as "a file wouldn't play" or "saving playlists to the USB took</p>
-  <p>longer than 3 seconds", crash lines from the app's own code, the app's version, and the phone's</p>
-  <p>make, model and Android version. A note can mention the name of a USB stick, or of a file or</p>
-  <p>folder an error was about. It holds no music and nothing about you.</p>
-  <p>The log never leaves the phone by itself. Settings › Beta › Send diagnostics turns it into a text</p>
-  <p>file and opens Android's share menu; it goes only to the app and person you choose. Settings ›</p>
-  <p>Beta › Clear the log deletes it.</p>
-  <h2>Tips and ratings</h2>
-  <p>Settings › Support CueCue offers optional tips, paid through Google Play. Google handles the payment</p>
-  <p>and keeps the record of it under Google's own privacy policy; the app never sees your payment</p>
-  <p>details and only learns that a tip went through, so it can say thank you. Tips unlock nothing.</p>
-  <p>After you've used the app for a while, it may ask Google Play to show its rating card. Any rating or</p>
-  <p>review you write goes to Google Play. To decide when to ask, the app counts on the phone how many</p>
-  <p>days it's been used and how many times something worked (a USB saved, songs added). Those counts</p>
-  <p>never leave the phone.</p>
+  <p>The app keeps a small log on the phone so problems can be found and fixed. It holds:</p>
+  <ul>
+    <li><b>Errors and slow spots.</b> Short notes such as “a file wouldn't play” or “saving playlists to the USB took longer than 3 seconds”, and things you tried that didn't work. Some notes mention a count of songs or files, the type of a file (MP3, FLAC and so on), or a technical error from Android. An error can include the name of a USB stick, or of a file the error was about; paths to files and folders, and web addresses, are left out.</li>
+    <li><b>Crashes.</b> The error and a few lines of the app's own code where it happened.</li>
+    <li><b>Which features get used.</b> Just the feature's name, such as “loop” or “download”, and a few notes on what happened: a USB backed up or copied (how many files), whether Pro is unlocked or a tip was given, whether a home library is connected (on or off, not its address), and how long one Mix mode view was open.</li>
+    <li><b>What you write</b> in Suggest or report or Tell us how a player worked, word for word, up to 2,000 characters, with the kind or result you picked, the name you gave and, for a player report, the email address if you added one.</li>
+  </ul>
+  <p>There's no music in it, and nothing about you apart from what you write in a report. Each entry has the time it happened and the app's version. Notes other than your own reports are cut off at 500 characters.</p>
+
+  <h2>When it's sent</h2>
+  <p>Nothing goes out by itself unless you turn on <b>Send automatically</b> in Settings › Beta (Settings › Feedback in the version from Google Play). It starts off. With it on, any part of the log that hasn't been sent yet goes when you turn it on and each time the app comes to the front (at most once a minute).</p>
+  <p>Two things send when you choose to, even with Send automatically off:</p>
+  <ul>
+    <li><b>Suggest or report</b> and <b>Tell us how a player worked.</b> Tapping Send sends what you wrote, along with any of the log that hasn't gone yet, so a problem can be traced.</li>
+    <li><b>Send diagnostics.</b> This makes a text file of the log, with the phone's make, model and Android version at the top, and opens Android's share menu. It goes only to the app and person you choose.</li>
+  </ul>
+  <p><b>Clear the log</b> in the same section deletes the log on the phone.</p>
+  <p>Each batch that's sent also carries:</p>
+  <ul>
+    <li>A random install ID. It's made up on the phone the first time it's needed, and it lets reports from one phone be grouped together. It isn't linked to your name, Google account, email, phone number or any advertising ID. Uninstalling the app throws it away, and a new one is made if you install it again.</li>
+    <li>The kind of device (“Android phone” or “Android tablet”, not the make or model) and the Android version.</li>
+  </ul>
+
+  <h2>Where it goes</h2>
+  <p>To a small service I run with a cloud hosting provider (a small web service that saves to a database), over an encrypted connection. It only accepts new reports. It saves the things listed above and nothing else from the request, so no IP address is stored, though the hosting provider, which carries the request, sees one as any web host would. I read the reports to fix bugs and to decide what to work on next. They aren't shared with anyone else, used for advertising or sold.</p>
+  <p>Reports aren't deleted automatically at the moment. Because they aren't tied to you, there's no way to look up “your” reports by name or email.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Your settings, play history, gigs and tracklists, the playlists and songs you keep on the phone (Downloads, including songs downloaded from your home library), your home library's address and token, and backups you make to the phone are kept in the app's own storage. Backups you save to another folder or stick go where you choose. Uninstalling the app deletes its own storage.</p>
+
+  <h2>Pro, tips and ratings</h2>
+  <p>CueCue Pro is a subscription bought through Google Play, and Settings › Support CueCue offers optional tips paid the same way. Buying, restoring and cancelling go through Google Play. Google handles the payment and keeps the record of it under Google's own privacy policy; the app never sees your payment details and only learns whether Pro is active or a tip went through. Tips unlock nothing.</p>
+  <p>After you've used the app for a while, it may ask Google Play to show its rating card. Any rating or review you write goes to Google Play. To decide when to ask, the app counts on the phone how many days it's been used and how many times something worked (a USB saved, songs added). Those counts never leave the phone.</p>
+
   <h2>Permissions</h2>
   <ul>
+    <li><b>Internet</b>: for the home library, the known issues list, and sending diagnostics and reports, as described above.</li>
     <li><b>Notifications</b>: for the playback controls in the notification and on the lock screen.</li>
     <li><b>Playing in the background</b>: so music keeps playing with the screen off.</li>
   </ul>
-  <p>The app doesn't ask for your location, contacts, camera, microphone, photos or phone storage as a</p>
-  <p>whole.</p>
+  <p>The app doesn't ask for your location, contacts, camera, microphone, photos or phone storage as a whole.</p>
+
   <h2>Children</h2>
   <p>The app is meant for adults and isn't directed at children.</p>
+
   <h2>Changes</h2>
   <p>If what the app does with data changes, this page changes with it and the date at the top moves.</p>
+
   <h2>Questions</h2>
-  <p>Email nicholaspjm@gmail.com.</p>
+  <p>Email hello@cuecuedj.app.</p>
 <footer>
-  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · <a href="index.html#feedback">Feedback</a> · nicholaspjm@gmail.com</p>
+  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · <a href="index.html#feedback">Feedback</a> · hello@cuecuedj.app</p>
 </footer>
 </main>
 

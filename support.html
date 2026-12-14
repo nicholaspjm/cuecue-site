@@ -6,6 +6,7 @@
 <meta name="description" content="Help with the app: which USB sticks work, editing a stick safely, backups, Clean up, the pre-gig check, and Pro.">
 <title>Support · CueCue</title>
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="canonical" href="https://cuecuedj.app/support.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -19,13 +20,13 @@
 
   <div class="qa">
     <h3>From inside the app</h3>
-    <p>Go to <span class="path">Settings › Beta › Suggest or report</span>. Pick Idea, Problem or Missing feature, write what happened and what you were doing, then tap Send.</p>
+    <p>Go to <span class="path">Settings › Feedback › Suggest or report</span> (on the TestFlight beta, <span class="path">Settings › Beta › Suggest or report</span>). Pick Idea, Problem or Missing feature, write what happened and what you were doing, then tap Send.</p>
     <p>It goes with the app's log of errors and slow spots, so a problem can be traced back to what the app was doing at the time. There's no reply through the app, so if you'd like an answer, email as well.</p>
   </div>
 
   <div class="qa">
     <h3>By email</h3>
-    <p><a href="mailto:nicholaspjm@gmail.com">nicholaspjm@gmail.com</a></p>
+    <p><a href="mailto:hello@cuecuedj.app">hello@cuecuedj.app</a></p>
     <p>It helps to say which iPhone and iOS version you're on, whether the stick was exported from DJ software or is a plain folder of music, and what you tapped just before it went wrong. A screenshot is gold.</p>
   </div>
 
@@ -40,6 +41,7 @@
     <li><a href="#sticks">Which USBs work</a></li>
     <li><a href="#safe">Is editing safe</a></li>
     <li><a href="#players">What DJ players need</a></li>
+    <li><a href="#ready">Make it ready</a></li>
     <li><a href="#cleanup">Clean up</a></li>
     <li><a href="#pregig">Pre-gig check</a></li>
     <li><a href="#backups">Backups</a></li>
@@ -54,7 +56,7 @@
     <p>Two kinds, and the app works out which it's looking at.</p>
     <ul>
       <li><b>A USB exported from DJ software.</b> You get its playlists and folders, hot cues, memory cues and loops, and the waveforms from the DJ library on the USB. You can edit its playlists on the phone, and DJ players see the changes.</li>
-      <li><b>Any other stick or folder of music.</b> A plain USB, a folder in Files, or music on the phone itself. Each folder of songs shows up as a playlist, M3U playlists in it are listed too, and tags and artwork are read from the files. These are read-only: the app plays them but doesn't change them.</li>
+      <li><b>Any other stick or folder of music.</b> A plain USB, a folder in Files, or music on the phone itself. Each folder of songs shows up as a playlist, M3U playlists in it are listed too, and tags and artwork are read from the files. The app plays them as they are, and <a href="#ready">Make it ready</a> can turn one into a DJ USB.</li>
     </ul>
     <p>Plug the stick into the phone (USB-C, or with an adapter) and choose it once; after that it opens by itself when you plug it in. You can have up to four open at once and switch between them at the top of the USB tab. You can also import songs from Files so they play with no stick at all.</p>
   </div>
@@ -69,7 +71,7 @@
       <li><b>Nothing written over your own changes.</b> If the stick was changed in your DJ software since the app last read it, the edit is refused and the stick is read again.</li>
       <li><b>Songs are never deleted.</b> Removing a song from a playlist, or deleting a playlist, leaves the music files where they are.</li>
     </ul>
-    <p>Anything can be undone with <span class="path">Restore a backup</span> in the USB menu. Two habits worth keeping: tap Eject and wait for “Safe to unplug” before pulling the stick out, and keep your library on your computer too, so you can always export the stick again.</p>
+    <p>Right after a change, <span class="path">Undo</span> in the USB menu (or shaking the phone on the USB tab) takes it back. Anything older can be undone with <span class="path">Restore a backup</span> in the USB menu. Two habits worth keeping: tap Eject and wait for “Safe to unplug” before pulling the stick out, and keep your library on your computer too, so you can always export the stick again.</p>
   </div>
 
   <div class="qa" id="players">
@@ -82,7 +84,14 @@
       <li>DJ players play up to <span class="num">96 kHz</span> and <span class="num">24-bit</span>.</li>
       <li>FLAC and ALAC only play on newer DJ players.</li>
     </ul>
+    <p>USBs exported from rekordbox keep two libraries: the Device Library for older players and OneLibrary for the newest ones. The app edits both. A USB with only the Device Library still works on older players; the newest players may not show its playlists until it's exported again from rekordbox.</p>
     <p>If a DJ player ever says a stick's library is damaged after editing, use <span class="path">Repair the USB's library</span> in the USB menu (also under <span class="path">Clean up › Fix this USB</span>). It backs up first, too.</p>
+  </div>
+
+  <div class="qa" id="ready">
+    <h3>Can it make a USB ready for DJ players?</h3>
+    <p>Yes. Plug in a plain USB of music, tap <span class="path">Review</span> on the note the app shows for it, tick the folders to include and tap <span class="path">Make it ready</span>. The app writes a DJ library listing the songs where they already are, with a playlist for each folder, so DJ players can read it. Nothing is copied, moved or deleted. With Pro it can add waveforms and beat grids too, and the time left shows while it works. Files DJ players can't play stay on the USB but are left out of the library.</p>
+    <p>On the TestFlight beta you can also make a new DJ USB from songs and playlists on the phone, and wipe a USB from the USB menu (you type its name to confirm, and a backup is offered first).</p>
   </div>
 
   <div class="qa" id="cleanup">
@@ -101,7 +110,7 @@
   <div class="qa" id="pregig">
     <h3>What does the pre-gig check do?</h3>
     <p>Pick the playlists you'll play from and how long your slot is, then press Check. It goes through every song in them for missing files, songs some DJ players won't play, songs with no BPM, big tempo jumps, and whether there's enough music to fill the slot. Results come in one at a time, and tapping one shows the songs it's about.</p>
-    <p>At the end, one tap backs up the stick's playlists to the phone. It's in the USB menu and needs a USB exported from DJ software plugged in.</p>
+    <p>At the end, one tap backs up the stick's playlists to the phone. Checking the USB and backing up are free; seeing whether your set fills your slot is part of Pro. It's in the USB menu and needs a USB exported from DJ software plugged in.</p>
   </div>
 
   <div class="qa" id="backups">
@@ -116,7 +125,7 @@
 
   <div class="qa" id="pro">
     <h3>What's free and what's Pro?</h3>
-    <p>Playing, editing, backups, Clean up and Mix mode are free. Pro is for the extras that save working DJs time. TestFlight testers have everything unlocked.</p>
+    <p>Playing, checking, backing up and editing your USB are always free. Clean up, Mix mode and the basic tracklist are free too. Pro is for the extras that save working DJs time. TestFlight testers have everything unlocked.</p>
     <div class="plans">
       <div class="plan">
         <h3>Free</h3>
@@ -126,8 +135,12 @@
           <li>Edit playlists on the stick</li>
           <li>Backups and Restore</li>
           <li>Clean up and tidier names</li>
+          <li>Check the USB before a gig, and back up its playlists to the phone</li>
+          <li>Copy or share the tracklist of your latest set</li>
           <li>EQ, filter and loops in the player</li>
-          <li>Keep songs on the phone</li>
+          <li>Keep songs and whole USBs on the phone</li>
+          <li>Make it ready for DJ players</li>
+          <li>Undo USB changes</li>
           <li>History</li>
           <li>Mix mode</li>
           <li>Copy playlists between sticks, and back up to another USB</li>
@@ -136,16 +149,16 @@
       <div class="plan">
         <h3>Pro</h3>
         <ul>
-          <li>Gig prep: check the stick, back up its playlists to your phone, see if your set fills your slot</li>
-          <li>Tracklists after a gig</li>
+          <li>Tracklists for every set, in CSV and radio-report formats, and as an image</li>
+          <li>Set timing: see if your set fills your slot</li>
           <li>Smart playlists written to the stick</li>
           <li>Song analysis on your phone</li>
           <li>RGB, Blue and Monotone waveforms</li>
-          <li>Home library</li>
+          <li>Home library (TestFlight beta for now)</li>
         </ul>
       </div>
     </div>
-    <p>Pro is <span class="num">$4.99</span> a month or <span class="num">$39.99</span> a year (US dollars; other countries pay the local equivalent). It's an App Store subscription, so it's paid, cancelled and restored through your Apple Account.</p>
+    <p>Pro is <span class="num">$4.99</span> a month or <span class="num">$39.99</span> a year (US dollars; other countries pay the local equivalent). It's an App Store subscription, so it's paid, cancelled and restored through your Apple Account. On Android it's a Google Play subscription at the same prices.</p>
   </div>
 
   <div class="qa" id="offline">
@@ -155,16 +168,24 @@
 
   <div class="qa" id="home">
     <h3>What's the home library?</h3>
-    <p>An option for people with a big collection on a computer at home. A small server runs on that computer, and the app can then search the whole collection, see which playlists a song is in and play or download from it, from anywhere. It talks only to the address you type into the app. It takes some setting up, so email if you'd like to try it.</p>
+    <p>An option for people with a big collection on a computer at home. It's in the TestFlight beta for now, not yet in the App Store version. A small program on that computer shares your rekordbox collection with the app: every song, wherever it is on the computer, with your rekordbox playlists. rekordbox is only read, never changed. Without rekordbox it shares your Music folder. In the app you can then search it, play it, and download playlists and songs to your phone.</p>
+    <p><b>Setting it up.</b> On a Mac, open Terminal and paste:</p>
+    <p class="path">curl -LsSf https://cuecuedj.app/home/install.sh | sh</p>
+    <p>On Windows, open PowerShell and paste:</p>
+    <p class="path">powershell -ExecutionPolicy Bypass -c "irm https://cuecuedj.app/home/install.ps1 | iex"</p>
+    <p>It asks no questions and starts by itself whenever the computer does. It ends by showing a square code. In the app, go to <span class="path">Settings › Home library › Scan the code</span> and point the camera at it. If scanning doesn't work, tap <span class="path">Type the address and code</span> and type the address and the 6 numbers shown under the square. To see the code again later, run <span class="path">cuecue pair</span> on the computer.</p>
+    <p><b>Songs on your phone.</b> In <span class="path">Library › Playlists</span>, tap the list button and tick playlists: they download and stay up to date whenever your phone is home. Adding songs to a playlist can pick from the home library too.</p>
+    <p><b>Away from home.</b> <span class="path">Settings › Home library › Play away from home</span> is an experimental Pro option that plays your home library when you're out, through the CueCue relay. Everything is encrypted between your phone and your computer, so the relay can't see your music or playlists. Turn it on while you're at home.</p>
   </div>
 
   <div class="qa" id="report">
     <h3>How do I send a report?</h3>
-    <p><span class="path">Settings › Beta › Suggest or report</span>. Choose Idea, Problem or Missing feature, write it down and tap Send. For a problem, say what happened and what you were doing, and the app's log goes along with it.</p>
-    <p>The log is also sent by itself when the app opens, unless you turn off <span class="path">Settings › Beta › Send automatically</span>. <a href="privacy.html">The privacy page</a> says exactly what's in it.</p>
+    <p><span class="path">Settings › Feedback › Suggest or report</span> (<span class="path">Settings › Beta</span> on the TestFlight beta). Choose Idea, Problem or Missing feature, write it down and tap Send. For a problem, say what happened and what you were doing, and the app's log goes along with it.</p>
+    <p>The log is also sent by itself when the app opens, unless you turn off <span class="path">Send automatically</span> in the same section. <a href="privacy.html">The privacy page</a> says exactly what's in it.</p>
   </div>
 <footer>
-  <p><a href="index.html">CueCue</a> · <a href="index.html#feedback">Feedback</a> · <a href="privacy.html">Privacy</a> · nicholaspjm@gmail.com</p>
+  <p class="small dim">CueCue is an independent app. It is not affiliated with or endorsed by the makers of rekordbox or CDJ players. rekordbox and CDJ are trademarks of their owners.</p>
+  <p><a href="index.html">CueCue</a> · <a href="index.html#feedback">Feedback</a> · <a href="privacy.html">Privacy</a> · hello@cuecuedj.app · © 2026</p>
 </footer>
 </main>
 

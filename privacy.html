@@ -6,6 +6,7 @@
 <meta name="description" content="What the app sends, where it goes, and how to switch it off.">
 <title>Privacy · CueCue</title>
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="canonical" href="https://cuecuedj.app/privacy.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,9 +14,9 @@
 <main class="card page">
   <a class="back" href="index.html">← cuecue</a>
   <h1>Privacy</h1>
-  <p class="updated">Last updated 5 December 2026 (screen times, visits and chosen settings added)</p>
+  <p class="updated">Last updated 14 December 2026 (first-time steps, where the app is put away, Pro and tip notes added; camera for the home library code)</p>
 
-  <p>This page is about the iPhone app. The Android app is different (it has no internet access): see <a href="privacy-android.html">Privacy on Android</a>.</p>
+  <p>This page is about the iPhone app. The Android app has its own page: see <a href="privacy-android.html">Privacy on Android</a>.</p>
 
   <p class="lede">The app has no accounts, no ads and no tracking, and nothing is sold. Your music never leaves your phone or your sticks. The one thing it sends is a log that helps fix problems, and you can switch that off.</p>
 
@@ -37,6 +38,7 @@
     <li><b>Which features get used.</b> Once a day at most for each feature, just its name, such as “search” or “backup”, with no detail of what you did with it.</li>
     <li><b>Which screens are looked at, and for how long.</b> Just the screen's name (“Search”, “Settings”, “the player in the Cover layout”) and the seconds it was open, never what was on it.</li>
     <li><b>Visits.</b> That the app was opened, and when it's put away, how long it was open.</li>
+    <li><b>Where people get stuck.</b> The first-time steps (the app first opened, a USB chosen, a first song played and so on), each once, with the seconds since the app was first opened; the name of the last screen and the last feature used when the app is put away; when the Pro page or a Pro note is shown and which of its buttons is tapped; and when a note such as Make it ready or Repair is shown (once a day at most), tapped or closed. Just these names, never what was on the screen.</li>
     <li><b>How the app is set up.</b> Once a day at most: the player layout, waveform colours, light or dark, and whether a home library is connected (on or off, not its address).</li>
     <li><b>What you write in Suggest or report,</b> word for word, up to 2,000 characters, and whether you picked Idea, Problem or Missing feature.</li>
   </ul>
@@ -62,7 +64,7 @@
   <p>Reports aren't deleted automatically at the moment. Because they aren't tied to you, there's no way to look up “your” reports by name or email.</p>
 
   <h2>Switching it off</h2>
-  <p>Turn off <span class="path">Settings › Beta › Send automatically</span>. The log still builds up on the phone, but nothing goes out by itself.</p>
+  <p>Turn off <span class="path">Settings › Feedback › Send automatically</span> (<span class="path">Settings › Beta</span> on the TestFlight beta). The log still builds up on the phone, but nothing goes out by itself.</p>
   <p>Two things still send when you choose to:</p>
   <ul>
     <li><b>Suggest or report.</b> Tapping Send sends your message, along with any of the log that hasn't gone yet, so a problem can be traced. This happens even with Send automatically off, because you asked for it.</li>
@@ -72,7 +74,8 @@
   <h2>Other connections</h2>
   <ul>
     <li><b>Version check.</b> When the app opens, it asks the same service which app version is the newest and which is the oldest still supported, so an older build with a known problem can ask you to update before it touches a stick. The request says it's the iPhone app and carries nothing about you. If there's no signal, nothing is blocked.</li>
-    <li><b>Home library (optional).</b> If you connect a home library, the app talks to the server address you type in, which is your own computer, and to nothing else for it. Your songs, playlists and searches go between your phone and your computer only. iOS asks for permission to use the local network for this.</li>
+    <li><b>Home library (optional, TestFlight beta for now).</b> If you connect a home library, the app talks to your own computer at the address in the code it shows. Your songs, playlists and searches go between your phone and your computer only. iOS asks for permission to use the local network for this, and for the camera if you scan the code. The camera is only used to read that code; nothing is recorded or sent.</li>
+    <li><b>Away from home (optional, experimental).</b> If you turn on Play away from home, your phone and your computer both connect to the CueCue relay, which passes messages between them. They are encrypted on your phone and your computer with a key only those two have, so the relay can't read your songs, playlists or searches. The relay sees a random-looking room number, how much data goes through and when, and keeps only a daily total of data per room to enforce limits.</li>
     <li><b>Pro subscription.</b> Buying, restoring and cancelling Pro go through Apple's App Store. I never see your payment details; the app only learns whether Pro is active.</li>
     <li><b>Tips.</b> Optional tips in Settings › Support CueCue are paid through Apple's App Store in the same way. They unlock nothing.</li>
   </ul>
@@ -80,15 +83,15 @@
   <h2>What stays on your phone</h2>
   <p>Your music, playlists, cues, play history, tracklists, downloaded songs, backups and settings are kept on the phone, on your sticks, or in the folders you choose in Files. If you back up a stick to a cloud drive through Files, that copy is handled by that service, the same as any file you put there.</p>
   <p>If you save a song card to Photos, iOS asks first, and the app can only add pictures. It can't see your photos.</p>
-  <p>The app doesn't ask for your location, contacts, camera or microphone.</p>
+  <p>The app doesn't ask for your location, contacts or microphone. It asks for the camera only to scan a home library code, as described above.</p>
 
   <h2>Changes</h2>
   <p>If what the app sends changes, this page changes with it and the date at the top moves.</p>
 
   <h2>Questions</h2>
-  <p>Email <a href="mailto:nicholaspjm@gmail.com">nicholaspjm@gmail.com</a>.</p>
+  <p>Email <a href="mailto:hello@cuecuedj.app">hello@cuecuedj.app</a>.</p>
 <footer>
-  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · <a href="index.html#feedback">Feedback</a> · nicholaspjm@gmail.com</p>
+  <p><a href="index.html">CueCue</a> · <a href="support.html">Support</a> · <a href="index.html#feedback">Feedback</a> · hello@cuecuedj.app</p>
 </footer>
 </main>
 
