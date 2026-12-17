@@ -3,10 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Help with the app: which USB sticks work, editing a stick safely, backups, Clean up, the pre-gig check, and Pro.">
+<meta name="description" content="Help with the app: which USB sticks work, editing a stick safely, backups, Clean up and the pre-gig check.">
 <title>Support · CueCue</title>
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="canonical" href="https://cuecuedj.app/support.html">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -45,7 +44,6 @@
     <li><a href="#cleanup">Clean up</a></li>
     <li><a href="#pregig">Pre-gig check</a></li>
     <li><a href="#backups">Backups</a></li>
-    <li><a href="#pro">Free and Pro</a></li>
     <li><a href="#offline">No signal</a></li>
     <li><a href="#home">Home library</a></li>
     <li><a href="#report">Sending a report</a></li>
@@ -90,7 +88,7 @@
 
   <div class="qa" id="ready">
     <h3>Can it make a USB ready for DJ players?</h3>
-    <p>Yes. Plug in a plain USB of music, tap <span class="path">Review</span> on the note the app shows for it, tick the folders to include and tap <span class="path">Make it ready</span>. The app writes a DJ library listing the songs where they already are, with a playlist for each folder, so DJ players can read it. Nothing is copied, moved or deleted. With Pro it can add waveforms and beat grids too, and the time left shows while it works. Files DJ players can't play stay on the USB but are left out of the library.</p>
+    <p>Yes. Plug in a plain USB of music, tap <span class="path">Review</span> on the note the app shows for it, tick the folders to include and tap <span class="path">Make it ready</span>. The app writes a DJ library listing the songs where they already are, with a playlist for each folder, so DJ players can read it. Nothing is copied, moved or deleted. Files DJ players can't play stay on the USB but are left out of the library.</p>
     <p>On the TestFlight beta you can also make a new DJ USB from songs and playlists on the phone, and wipe a USB from the USB menu (you type its name to confirm, and a backup is offered first).</p>
   </div>
 
@@ -110,7 +108,7 @@
   <div class="qa" id="pregig">
     <h3>What does the pre-gig check do?</h3>
     <p>Pick the playlists you'll play from and how long your slot is, then press Check. It goes through every song in them for missing files, songs some DJ players won't play, songs with no BPM, big tempo jumps, and whether there's enough music to fill the slot. Results come in one at a time, and tapping one shows the songs it's about.</p>
-    <p>At the end, one tap backs up the stick's playlists to the phone. Checking the USB and backing up are free; seeing whether your set fills your slot is part of Pro. It's in the USB menu and needs a USB exported from DJ software plugged in.</p>
+    <p>At the end, one tap backs up the stick's playlists to the phone. Checking the USB and backing up are free. It's in the USB menu and needs a USB exported from DJ software plugged in.</p>
   </div>
 
   <div class="qa" id="backups">
@@ -123,43 +121,6 @@
     </ul>
   </div>
 
-  <div class="qa" id="pro">
-    <h3>What's free and what's Pro?</h3>
-    <p>Playing, checking, backing up and editing your USB are always free. Clean up, Mix mode and the basic tracklist are free too. Pro is for the extras that save working DJs time. TestFlight testers have everything unlocked.</p>
-    <div class="plans">
-      <div class="plan">
-        <h3>Free</h3>
-        <ul>
-          <li>Play any stick, folder or song on the phone</li>
-          <li>Playlists, cues and waveforms from DJ USBs</li>
-          <li>Edit playlists on the stick</li>
-          <li>Backups and Restore</li>
-          <li>Clean up and tidier names</li>
-          <li>Check the USB before a gig, and back up its playlists to the phone</li>
-          <li>Copy or share the tracklist of your latest set</li>
-          <li>EQ, filter and loops in the player</li>
-          <li>Keep songs and whole USBs on the phone</li>
-          <li>Make it ready for DJ players</li>
-          <li>Undo USB changes</li>
-          <li>History</li>
-          <li>Mix mode</li>
-          <li>Copy playlists between sticks, and back up to another USB</li>
-        </ul>
-      </div>
-      <div class="plan">
-        <h3>Pro</h3>
-        <ul>
-          <li>Tracklists for every set, in CSV and radio-report formats, and as an image</li>
-          <li>Set timing: see if your set fills your slot</li>
-          <li>Smart playlists written to the stick</li>
-          <li>Song analysis on your phone</li>
-          <li>RGB, Blue and Monotone waveforms</li>
-          <li>Home library (TestFlight beta for now)</li>
-        </ul>
-      </div>
-    </div>
-    <p>Pro is <span class="num">$4.99</span> a month or <span class="num">$39.99</span> a year (US dollars; other countries pay the local equivalent). It's an App Store subscription, so it's paid, cancelled and restored through your Apple Account. On Android it's a Google Play subscription at the same prices.</p>
-  </div>
 
   <div class="qa" id="offline">
     <h3>Does it need signal?</h3>
@@ -175,7 +136,7 @@
     <p class="path">powershell -ExecutionPolicy Bypass -c "irm https://cuecuedj.app/home/install.ps1 | iex"</p>
     <p>It asks no questions and starts by itself whenever the computer does. It ends by showing a square code. In the app, go to <span class="path">Settings › Home library › Scan the code</span> and point the camera at it. If scanning doesn't work, tap <span class="path">Type the address and code</span> and type the address and the 6 numbers shown under the square. To see the code again later, run <span class="path">cuecue pair</span> on the computer.</p>
     <p><b>Songs on your phone.</b> In <span class="path">Library › Playlists</span>, tap the list button and tick playlists: they download and stay up to date whenever your phone is home. Adding songs to a playlist can pick from the home library too.</p>
-    <p><b>Away from home.</b> <span class="path">Settings › Home library › Play away from home</span> is an experimental Pro option that plays your home library when you're out, through the CueCue relay. Everything is encrypted between your phone and your computer, so the relay can't see your music or playlists. Turn it on while you're at home.</p>
+    <p><b>Away from home.</b> <span class="path">Settings › Home library › Play away from home</span> is an experimental option that plays your home library when you're out, through the CueCue relay. Everything is encrypted between your phone and your computer, so the relay can't see your music or playlists. Turn it on while you're at home.</p>
   </div>
 
   <div class="qa" id="report">
